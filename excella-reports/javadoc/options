@@ -6,21 +6,21 @@
 -source
 '1.8'
 -sourcepath
-'/home/maruyama/excella-build/excella-reports/src/main/java'
+'/home/maruyama/excella/excella-reports/src/main/java:/home/maruyama/excella/excella-reports/target/generated-sources/annotations'
 -author
 -bottom
-'Copyright &#169; 2009&#x2013;2023. All rights reserved.'
+'Copyright &#169; 2009&#x2013;2026. All rights reserved.'
 -charset
 'UTF-8'
 -d
-'/home/maruyama/excella-build/excella-reports/target/apidocs'
+'/home/maruyama/excella/excella-reports/target/apidocs'
 -docencoding
 'UTF-8'
 -doctitle
-'excella-reports 2.2 API'
+'excella-reports 2.3 API'
 -linkoffline
-'https://docs.oracle.com/javase/8/docs/api' '/home/maruyama/excella-build/excella-reports/target/javadoc-bundle-options'
+'https://docs.oracle.com/en/java/javase/11/docs/api' '/home/maruyama/excella/excella-reports/target/javadoc-bundle-options'
 -use
 -version
 -windowtitle
-'excella-reports 2.2 API'
+'excella-reports 2.3 API'
